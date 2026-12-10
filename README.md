@@ -1,2 +1,1 @@
-# GITbarbados
-GIT
+# GIT
